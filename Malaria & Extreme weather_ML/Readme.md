@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Malaria & Extrem weather_ML/Malaria & Extre ML.png" width="100%" >
+  <img src="Research-Publications/Malaria & Extrem weather_ML/Malaria & Extre ML.png" width="100%" >
 </p>
 
 
