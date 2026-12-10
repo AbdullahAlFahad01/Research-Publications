@@ -1,18 +1,17 @@
 
-<!-- PROJECT IMAGE: Replace with your actual figure path -->
 <p align="center">
   <img src="Malaria & Extrem weather_ML/Malaria & Extre ML.png" width="100%" alt="Malaria and Extreme Weather Research">
 </p>
 
 <h1 align="center">
-Determinants of Malaria Incidence in 78 Endemic Countries
+  Determinants of Malaria Incidence in 78 Endemic Countries
 </h1>
 
 <h3 align="center">
-An Explainable Machine Learning Analysis of Climate and Extreme Weather (2000–2022)
+  An Explainable Machine Learning Analysis of Climate and Extreme Weather (2000–2022)
 </h3>
 
-
+---
 
 ## Overview
 
@@ -56,10 +55,14 @@ SHAP analysis provides insights into the importance and direction of individual 
 ```text
 Malaria-Extreme-Weather-ML/
 │
-├── Dataset/
-├── Notebooks/
-├── Figures/
-├── Results/
+├── Malaria & Extrem weather_ML/
+│   ├── Malaria & Extre ML.png
+│   ├── Dataset/
+│   ├── Notebooks/
+│   ├── Figures/
+│   └── Results/
+│
+├── LICENSE
 ├── Malaria & Extreme Weather Code.txt
 ├── Malaria vs Extrm Weather.xlsx
 └── README.md
@@ -69,7 +72,7 @@ Malaria-Extreme-Weather-ML/
 
 **Title:** Explainable Machine Learning for Predicting Global Malaria Incidence From 2000 to 2022 With Climatic and Extreme Weather Conditions Across 78 Endemic Countries: A Retrospective Ecological Study.
 
-📄 [Read the Research Paper](https://onlinelibrary.wiley.com/doi/10.1002/hsr2.73311)
+📄 **[Read the Published Research Paper](https://onlinelibrary.wiley.com/doi/10.1002/hsr2.73311)**
 
 ## Author
 
@@ -78,11 +81,11 @@ Malaria-Extreme-Weather-ML/
 Department of Statistics  
 Begum Rokeya University, Rangpur, Bangladesh
 
-Research Interests: Public Health, Epidemiology, Biostatistics, Machine Learning, and Explainable AI.
+**Research Interests:** Public Health, Epidemiology, Biostatistics, Machine Learning, and Explainable AI.
 
 ### Google Scholar
 
-[Google Scholar Profile](https://scholar.google.com/citations?hl=en&user=h-s3N0cAAAAJ)
+[View Google Scholar Profile](https://scholar.google.com/citations?hl=en&user=h-s3N0cAAAAJ)
 
 ---
 
